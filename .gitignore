@@ -1,0 +1,10 @@
+# Variáveis de ambiente
+.env
+**/.env
+
+# Dependências
+node_modules/
+**/node_modules/
+
+# Arquivos temporários
+*.log
